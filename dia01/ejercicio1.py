@@ -1,8 +1,10 @@
-#El proyecto del día 1 consiste en crear un programa que con 2 preguntas al usuario cree el nombre de una cervecería.
-#print("El nombre de su cervecería es : " + input("\nIngrese su color favorito : ") + " " + input("Ingrese su Ciudad favorita : "))
+"""
+Generador de nombres de cervecería.
 
-#Lección de seguimiento 
-print("Rojo", "Salamanca")
-print("Rojo" + "Salamanca")
-print("Edad:", 25)
-print("Edad: " + 25)
+Programa que con 2 preguntas al usuario crea el nombre de una cervecería.
+"""
+nombre = input("Escriba su nombre : ")
+ciudad_fav = input("¿Cúal es su ciudad favorita? : ")
+color_fav = input("¿Cúal es su color favorito? : ")
+print(f"Hola {nombre}, el nombre de su cervecería es : {ciudad_fav}{color_fav}")
+
