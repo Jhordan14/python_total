@@ -9,6 +9,9 @@ el resultado no debe de tener más de 2 decimales para ser fácil de leer.
 nombre = input("Escribe tu nombre : ")
 ventas_mes = input("¿Cuánto has vendido este mes? : ")
 ventas_total = float(ventas_mes)
-comision = round(ventas_total * 13 / 100, 2) # Redondea a 2 decimales por que necesitamos el valor de las comisiones y no que el modulo .2f agregue dos 0 si no hay decimales
+
+# Redondeo del valor (no solo de la presentación): es la cantidad
+# que se paga, y debe sumar bien si se acumulan comisiones.
+comision = round(ventas_total * 13 / 100, 2) 
 
 print(f"Hola {nombre}, el total de tus comisiones es de : {comision:.2f}")
